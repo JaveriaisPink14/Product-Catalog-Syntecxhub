@@ -172,14 +172,7 @@ product-catalog/
 ├── package.json               # Dependencies and scripts
 ├── server.js                  # Main application entry point
 └── README.md                  # Project documentation
-```
 
-## 🔒 Security Features
-
-- **Input Validation**: All inputs are validated using Mongoose schemas
-- **Error Handling**: Proper error responses prevent information leakage
-- **CORS Ready**: Configured for cross-origin requests
-- **Environment Variables**: Sensitive data stored securely
 
 ## 🚀 Deployment
 
@@ -188,48 +181,9 @@ product-catalog/
 npm run dev
 ```
 
-### Production Deployment
-1. Set up your production MongoDB database
-2. Update `.env` with production credentials
-3. Run the application:
-   ```bash
-   npm start
-   ```
 
-### Docker Deployment (Optional)
-```dockerfile
-FROM node:14
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-EXPOSE 3000
-CMD ["npm", "start"]
-```
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
-## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 📞 Support
-
-If you have any questions or need help with this project, please open an issue on GitHub or contact the maintainers.
-
-## 🔄 Future Enhancements
-
-- [ ] User authentication and authorization
-- [ ] Product image upload functionality
-- [ ] Advanced filtering and search capabilities
-- [ ] Product reviews and ratings system
-- [ ] Inventory management features
-- [ ] API documentation with Swagger
-- [ ] Rate limiting and caching
-- [ ] Admin dashboard
